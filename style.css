@@ -1,0 +1,127 @@
+@font-face {
+    font-family: Spartan;
+    src: url('./LeagueSpartan-VariableFont_wght.ttf');
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Spartan;
+    /* margin: 120px 150px; */
+}
+
+.main{
+    display: flex;
+    justify-content: space-between;
+    margin: 120px 150px 60px 150px;
+}
+
+.content{
+    width: 500px;
+}
+
+.title{
+    color: #502050;
+    margin-bottom: 20px;
+    font-size: 3.8rem;
+}
+.description{
+    font-weight: 400;
+    font-size: 1.3rem;
+    line-height: 1.2rem;
+    color: hsl(303, 10%, 53%);
+}
+.rate-item{
+    color: #502050;
+    font-weight: bold;
+    width: 400px;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 15px;
+    background-color: hsl(300, 24%, 96%);
+    display: flex;
+    align-items: center;
+}
+.item1{
+    position: relative;
+    right: 100px;
+}
+.item2{
+    position: relative;
+    right: 50px;
+}
+.stars{
+    margin-right: 20px;
+}
+.stars img{
+    margin-right: 5px;
+}
+
+.reviews{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 150px;
+}
+
+.review-item{
+    padding: 40px;
+    width: 390px;
+    border-radius: 10px;
+    background-color: #502050;
+    color: #f7f2f7;
+}
+
+.profile{
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+.profile p{
+    line-height: 1.5rem;
+    font-weight: bold;
+}
+.profile span{
+    color: #ee68a4;
+}
+.profile img{
+    border-radius: 50%;
+    width: 40px;
+}
+.container{
+    margin-left: 20px;
+}
+.review{
+    font-size: 1.1rem;
+    line-height: 1.3rem;
+}
+.second-item{
+    position: relative;
+    top: 30px;
+}
+.third-item{
+    position: relative;
+    top: 60px;
+}
+
+@media (max-width: 480px) {
+    .main{
+        display: block;
+        margin: 0;
+        text-align: center;
+    }
+    .rate-item{
+        margin: 10px 50px;
+    }
+    .item1, .item2, .item3{
+        position: static;
+    }
+    .reviews{
+        flex-direction: column;
+        margin: 10px 50px;
+    }
+
+}
